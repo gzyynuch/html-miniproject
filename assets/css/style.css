@@ -1,0 +1,464 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  position: relative;
+  background-color: #ddd;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+section {
+  padding: 70px 0;
+}
+
+.container {
+  max-width: 1300px;
+  margin: auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col-4 {
+  width: calc(100% / 3 - 15px);
+  margin-bottom: 30px;
+}
+
+.col-3 {
+  width: 25%;
+}
+
+.card {
+  margin-inline: 15px;
+  text-align: center;
+  position: relative;
+}
+
+header {
+  background-color: #1e1e1e;
+}
+
+.logo img {
+  width: 200px;
+  display: flex;
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 999;
+  background: transparent;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.navbar-nav {
+  list-style-type: none;
+}
+
+.navbar .navbar-nav {
+  display: flex;
+  flex-direction: row;
+}
+
+.navbar .navbar-nav .nav-item .nav-link {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600px;
+  padding: 16px 30px;
+  display: block;
+  text-decoration: none;
+  transition: 0.03s;
+
+}
+
+.navbar .navbar-nav .nav-item .nav-link:hover {
+  color: #ffc800;
+  border-bottom: 1px solid #ffc800;
+}
+
+.navbar .btn-toggle {
+  position: absolute;
+  color: #7d7c7c;
+  right: 50px;
+  top: 14px;
+  border: 1px solid gray;
+  /* background-color: #7d7c7c; */
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: none;
+}
+
+.navbar .btn-toggle i {
+  margin-right: 4px;
+}
+
+.herobanner {
+  padding-top: 10.5rem;
+  padding-bottom: 6rem;
+  text-align: center;
+  color: #fff;
+  background-image: url('../images/header-bg.jpg');
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-position: center center;
+  background-size: cover;
+}
+
+.service {
+  background-color: #fff;
+}
+
+.service .title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.service .title h1 {
+  font-size: 40px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.service .title span {
+  font-style: italic;
+  color: #7d7c7c;
+  font-family: "Roboto Slab", serif;
+}
+
+.service .card i {
+  background-color: #ffc800;
+  color: #fff;
+  font-size: 70px;
+  padding: 25px;
+  border-radius: 100%;
+}
+
+.service .card h4 {
+  font-size: 25px;
+  line-height: 45px;
+}
+
+.service .card p {
+  font-size: 15px;
+  line-height: 25px;
+  font-family: "Roboto Slab", serif;
+  color: #7d7c7c;
+}
+
+.are-product {
+  background-color: #ddd;
+}
+
+.are-product .card .card-body h2 {
+  padding-top: 30px;
+}
+
+.are-product .card .card-body p {
+  font-family: "Roboto Slab", serif;
+  font-style: italic;
+  padding: 5px 0 30px 0;
+  color: #7d7c7c;
+}
+
+.are-product .card .card-body {
+  background-color: #fff;
+}
+
+.box {
+  width: 100%;
+  height: 292px;
+  background-color: #d9aa00e7;
+  position: absolute;
+  top: 93px;
+
+  transform: translate(0, -32%);
+  transition: 0.5s;
+  opacity: 0;
+}
+
+.are-product .card .box:hover {
+  opacity: 1;
+}
+
+.box i {
+  text-align: center;
+  line-height: 300px;
+  color: #ffffff;
+  font-size: 3em;
+}
+
+/* ==========================[Team]=================================== */
+
+.team .title-team {
+  margin-bottom: 30px;
+}
+
+.team .title-team h3 {
+  text-transform: uppercase;
+  word-spacing: 5px;
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.team .title-team p {
+  text-align: center;
+  color: grey;
+}
+
+.team .name-team .card {
+  width: 50%;
+  margin: 0 auto;
+}
+
+.team .name-team .card img {
+  border: 5px solid lightgray;
+  border-radius: 100%;
+  margin-bottom: 10px;
+}
+
+
+
+.name-team .card .card-tex span {
+  color: gray;
+}
+
+.name-team .card .card-icon {
+  margin: 10px auto;
+}
+
+.name-team .card .card-icon .icon {
+  display: inline-block;
+  margin: 0 8px;
+  background-color: #1e1e1e;
+  color: white;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 18px;
+  transition: background-color 0.3s;
+}
+
+.name-team .card .card-icon .icon:hover {
+  background-color: #333;
+}
+
+.decription {
+  margin: auto;
+  width: 70%;
+}
+
+.team .decription p {
+  margin: 10px auto;
+  text-align: center;
+
+}
+
+/* =============================[sourcle]===================================== */
+.sourcle {
+  background-color: #fff;
+  height: 100px;
+  display: flex;
+  align-items: center;
+}
+
+ul {
+  list-style-type: none;
+  display: flex;
+  margin-inline: -20px;
+}
+
+ul .image {
+  margin-inline: 20px;
+}
+
+.sourcle .image {
+  width: 100%;
+
+}
+
+.sourcle .image img {
+  width: 200px;
+}
+
+
+
+/* =========================[Footer]================================ */
+
+.footer {
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+  margin: 10px 0;
+}
+
+.footer-left p {
+  color: #333;
+  margin: 0;
+}
+
+.footer-center .icon {
+  display: inline-block;
+  margin: 0 8px;
+  background-color: #1e1e1e;
+  color: white;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 18px;
+  transition: background-color 0.3s;
+}
+
+.footer-center .icon:hover {
+  background-color: #333;
+}
+
+.footer-right a {
+  margin-right: 33px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-right a:hover {
+  text-decoration: underline;
+}
+
+/* ======================Responsive for smaller screens ================*/
+
+@media (max-width: 600px) {
+  .col-4 {
+    width: 100%;
+  }
+
+  .masthead h1 {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 2px;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-right a {
+    margin: 0 10px;
+  }
+}
+
+@media (min-width: 768px) {
+  .navbar {
+    padding: 50px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .navbar {
+    padding-inline: 25px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    padding-block: 20px;
+  }
+
+
+  .navbar .btn-toggle {
+    display: block;
+  }
+
+  .navbar .navbar-nav {
+    display: none;
+  }
+
+  .navbar .navbar-nav .nav-item .nav-link {
+    padding: 16px 0;
+  }
+}
+
+.masthead {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 120px 0;
+}
+
+.btn-yellow {
+  text-decoration: none;
+  color: #fff;
+  background-color: #ffc800;
+  padding: 20px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 5px;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.masthead h1 {
+  font-size: 4.7rem;
+  line-height: 8rem;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+}
+
+.masthead p {
+  font-style: italic;
+  line-height: 1.5rem;
+  font-family: "Roboto Slab", serif;
+  font-weight: 400;
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+}
